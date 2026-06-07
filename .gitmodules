@@ -1,0 +1,18 @@
+[submodule "AgriGuru"]
+	path = AgriGuru
+	url = git@github.com:praveen647/AgriGuru.git
+[submodule "AgriGuru-Flutter-App"]
+	path = AgriGuru-Flutter-App
+	url = git@github.com:praveen647/AgriGuru-Flutter-App.git
+[submodule "GoogleMaps-MCP"]
+	path = GoogleMaps-MCP
+	url = git@github.com:praveen647/GoogleMaps-MCP.git
+[submodule "agmarknet-mcp-server"]
+	path = agmarknet-mcp-server
+	url = git@github.com:praveen647/agmarknet-mcp-server.git
+[submodule "agmarknet-invoker"]
+	path = agmarknet-invoker
+	url = https://github.com/praveen647/agmarknet-invoker
+[submodule "crop-recommendation-naive-bayes"]
+	path = crop-recommendation-naive-bayes
+	url = git@github.com:praveen647/crop-recommendation-naive-bayes.git
